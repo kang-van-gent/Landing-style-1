@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>FlowKit | Premium UI Kit for Modern Designers & Developers</title>
+    <meta name="title" content="FlowKit | Premium UI Kit for Modern Designers & Developers">
+    <meta name="description"
+        content="Ship beautiful products in half the time with FlowKit. 500+ production-ready components, 20+ page templates, Figma files included. Trusted by 10,000+ designers.">
+    <meta name="keywords"
+        content="UI kit, design system, React components, Tailwind CSS, Figma, web design, frontend development, UI components, design templates">
+    <meta name="author" content="FlowKit">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://flowkit.design/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://flowkit.design/">
+    <meta property="og:title" content="FlowKit | Premium UI Kit for Modern Designers & Developers">
+    <meta property="og:description"
+        content="Ship beautiful products in half the time with FlowKit. 500+ production-ready components, 20+ page templates, Figma files included.">
+    <meta property="og:image" content="https://flowkit.design/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="FlowKit">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://flowkit.design/">
+    <meta name="twitter:title" content="FlowKit | Premium UI Kit for Modern Designers & Developers">
+    <meta name="twitter:description"
+        content="Ship beautiful products in half the time with FlowKit. 500+ production-ready components, 20+ page templates, Figma files included.">
+    <meta name="twitter:image" content="https://flowkit.design/twitter-image.jpg">
+    <meta name="twitter:creator" content="@flowkit">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#6366f1">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lykmapipo/themify-icons@0.1.2/css/themify-icons.css">
+    <link rel="stylesheet" href="styles/style.css">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "FlowKit",
+        "description": "Premium UI Kit for Modern Designers & Developers with 500+ components and 20+ page templates.",
+        "url": "https://flowkit.design/",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "offers": {
+            "@type": "AggregateOffer",
+            "lowPrice": "49",
+            "highPrice": "249",
+            "priceCurrency": "USD",
+            "offerCount": "3"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "ratingCount": "2000",
+            "bestRating": "5",
+            "worstRating": "1"
+        },
+        "author": {
+            "@type": "Organization",
+            "name": "FlowKit",
+            "url": "https://flowkit.design/"
+        }
+    }
+    </script>
+
+    <!-- FAQ Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What frameworks are supported?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "FlowKit works with React, Vue, and vanilla HTML/CSS. Tailwind CSS is included by default."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How do updates work?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Pro and Team plans include lifetime updates. Starter gets 1 year of updates included."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I use it for client projects?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Absolutely! All licenses allow commercial use. Build as many projects as you want."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What's your refund policy?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We offer a 14-day money-back guarantee. If you're not happy, we'll refund you, no questions asked."
+                }
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body class="bg-gradient-to-br from-slate-50 via-white to-violet-50 text-slate-800 overflow-x-hidden">
+    <!-- Decorative Blobs (hidden from screen readers) -->
+    <div class="blob w-96 h-96 bg-violet-300 top-0 left-0 -translate-x-1/2 -translate-y-1/2" aria-hidden="true"></div>
+    <div class="blob w-80 h-80 bg-pink-300 top-1/4 right-0 translate-x-1/2" style="animation-delay: -2s;"
+        aria-hidden="true"></div>
+    <div class="blob w-72 h-72 bg-orange-200 bottom-1/4 left-1/4" style="animation-delay: -4s;" aria-hidden="true">
+    </div>
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-white/70 border-b border-white/50" role="banner">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2" aria-label="FlowKit - Home">
+                <div
+                    class="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-500 to-pink-500 flex items-center justify-center">
+                    <i class="ti-infinite text-white text-xl" aria-hidden="true"></i>
+                </div>
+                <span class="text-xl font-bold text-slate-900">FlowKit</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" role="navigation"
+                aria-label="Main navigation">
+                <a href="#features" class="hover:text-violet-600 transition">Features</a>
+                <a href="#how" class="hover:text-violet-600 transition">How It Works</a>
+                <a href="#pricing" class="hover:text-violet-600 transition">Pricing</a>
+                <a href="#faq" class="hover:text-violet-600 transition">FAQ</a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle between light and dark theme">
+                    <i class="ti-light-bulb sun-icon" aria-hidden="true"></i>
+                    <i class="ti-shine moon-icon hidden" aria-hidden="true"></i>
+                </button>
+                <a href="#cta" class="btn-gradient px-5 py-2.5 rounded-full text-white text-sm font-semibold"
+                    role="button">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center pt-24 pb-20">
+            <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <div
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-violet-100 text-violet-700 text-sm font-medium">
+                        <i class="ti-star"></i>
+                        <span>Trusted by 10,000+ designers</span>
+                    </div>
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1.1] text-slate-900">
+                        Design faster with <span class="gradient-text">FlowKit</span>
+                    </h1>
+                    <p class="text-xl text-slate-600 leading-relaxed max-w-lg">
+                        The ultimate UI kit for modern designers. Ship beautiful products in half the time with our
+                        production-ready components.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#pricing"
+                            class="btn-gradient px-8 py-4 rounded-full text-white font-semibold text-lg inline-flex items-center gap-2">
+                            Start Building <i class="ti-arrow-right"></i>
+                        </a>
+                        <a href="#how"
+                            class="px-8 py-4 rounded-full border-2 border-slate-200 text-slate-700 font-semibold text-lg hover:border-violet-300 hover:bg-violet-50 transition inline-flex items-center gap-2">
+                            <i class="ti-control-play"></i> Watch Demo
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-8 pt-4">
+                        <div class="flex -space-x-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-gradient-to-br from-pink-400 to-violet-400 border-2 border-white">
+                            </div>
+                            <div
+                                class="w-10 h-10 rounded-full bg-gradient-to-br from-orange-400 to-pink-400 border-2 border-white">
+                            </div>
+                            <div
+                                class="w-10 h-10 rounded-full bg-gradient-to-br from-violet-400 to-indigo-400 border-2 border-white">
+                            </div>
+                            <div
+                                class="w-10 h-10 rounded-full bg-gradient-to-br from-cyan-400 to-violet-400 border-2 border-white">
+                            </div>
+                        </div>
+                        <div class="text-sm">
+                            <div class="flex items-center gap-1 text-amber-500">
+                                <i class="ti-star"></i><i class="ti-star"></i><i class="ti-star"></i><i
+                                    class="ti-star"></i><i class="ti-star"></i>
+                            </div>
+                            <span class="text-slate-600">4.9/5 from 2,000+ reviews</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-violet-400/20 to-pink-400/20 rounded-3xl blur-3xl">
+                    </div>
+                    <div class="relative glass-card rounded-3xl p-8 shadow-2xl">
+                        <div
+                            class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center">
+                            <div class="text-center text-slate-400">
+                                <i class="ti-image text-5xl"></i>
+                                <p class="mt-2 text-sm">Product Preview</p>
+                            </div>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between">
+                            <div class="flex gap-2">
+                                <span
+                                    class="px-3 py-1 rounded-full bg-violet-100 text-violet-700 text-xs font-medium">Figma</span>
+                                <span
+                                    class="px-3 py-1 rounded-full bg-pink-100 text-pink-700 text-xs font-medium">React</span>
+                                <span
+                                    class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-medium">Tailwind</span>
+                            </div>
+                            <span class="text-sm text-slate-500">v3.2.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pain Point Section -->
+        <section id="pain" class="py-24 bg-white/50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-sm font-semibold text-rose-500 uppercase tracking-wider">The Problem</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mt-4">Design is hard. Shipping is harder.
+                    </h2>
+                    <p class="text-lg text-slate-600 mt-4">Most teams waste weeks building the same UI patterns from
+                        scratch. Sound familiar?</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="glass-card rounded-2xl p-8 hover-lift">
+                        <div class="w-14 h-14 rounded-2xl feature-icon flex items-center justify-center mb-6">
+                            <i class="ti-time text-2xl text-rose-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Slow Development</h3>
+                        <p class="text-slate-600">Building components from scratch eats up valuable development time
+                            that could be spent on core features.</p>
+                    </div>
+                    <div class="glass-card rounded-2xl p-8 hover-lift">
+                        <div class="w-14 h-14 rounded-2xl feature-icon flex items-center justify-center mb-6">
+                            <i class="ti-unlink text-2xl text-rose-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Inconsistent Design</h3>
+                        <p class="text-slate-600">Without a unified system, your product feels fragmented and
+                            unprofessional to users.</p>
+                    </div>
+                    <div class="glass-card rounded-2xl p-8 hover-lift">
+                        <div class="w-14 h-14 rounded-2xl feature-icon flex items-center justify-center mb-6">
+                            <i class="ti-alert text-2xl text-rose-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Technical Debt</h3>
+                        <p class="text-slate-600">Quick fixes pile up into a maintenance nightmare that slows down your
+                            entire team.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section id="features" class="py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-sm font-semibold text-violet-600 uppercase tracking-wider">The Solution</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mt-4">Everything you need to ship fast</h2>
+                    <p class="text-lg text-slate-600 mt-4">A complete design system that works out of the box. No more
+                        reinventing the wheel.</p>
+                </div>
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="glass-card rounded-3xl p-10 hover-lift">
+                        <div class="flex items-start gap-6">
+                            <div
+                                class="w-16 h-16 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-600 flex items-center justify-center flex-shrink-0">
+                                <i class="ti-package text-2xl text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-slate-900 mb-3">500+ Components</h3>
+                                <p class="text-slate-600 mb-4">From buttons to complex data tables, every component you
+                                    need is included and ready to use.</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Forms</span>
+                                    <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Charts</span>
+                                    <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Tables</span>
+                                    <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Modals</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-3xl p-10 hover-lift">
+                        <div class="flex items-start gap-6">
+                            <div
+                                class="w-16 h-16 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center flex-shrink-0">
+                                <i class="ti-brush text-2xl text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-slate-900 mb-3">Fully Customizable</h3>
+                                <p class="text-slate-600 mb-4">Every component is built with CSS variables and Tailwind,
+                                    making customization a breeze.</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span
+                                        class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Theming</span>
+                                    <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Dark
+                                        Mode</span>
+                                    <span
+                                        class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Variables</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-3xl p-10 hover-lift">
+                        <div class="flex items-start gap-6">
+                            <div
+                                class="w-16 h-16 rounded-2xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center flex-shrink-0">
+                                <i class="ti-bolt text-2xl text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-slate-900 mb-3">Lightning Fast</h3>
+                                <p class="text-slate-600 mb-4">Optimized for performance with tree-shaking support. Only
+                                    ship what you actually use.</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">
+                                        < 50kb</span>
+                                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">SSR
+                                                Ready</span>
+                                            <span
+                                                class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">A11y</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-3xl p-10 hover-lift">
+                        <div class="flex items-start gap-6">
+                            <div
+                                class="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center flex-shrink-0">
+                                <i class="ti-layers text-2xl text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-slate-900 mb-3">20+ Page Templates</h3>
+                                <p class="text-slate-600 mb-4">Complete page layouts for dashboards, landing pages, auth
+                                    flows, and more.</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span
+                                        class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Dashboard</span>
+                                    <span
+                                        class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Landing</span>
+                                    <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 text-sm">Auth</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how" class="py-24 bg-slate-900 text-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-sm font-semibold text-violet-400 uppercase tracking-wider">How It Works</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mt-4">Start building in minutes</h2>
+                    <p class="text-lg text-slate-400 mt-4">Three simple steps to transform your workflow</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="relative">
+                        <div
+                            class="absolute top-12 left-1/2 w-full h-0.5 bg-gradient-to-r from-violet-500 to-transparent hidden md:block">
+                        </div>
+                        <div
+                            class="relative bg-slate-800/50 rounded-3xl p-8 border border-slate-700/50 hover:border-violet-500/50 transition">
+                            <div
+                                class="w-12 h-12 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-600 flex items-center justify-center mb-6 text-xl font-bold">
+                                1
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Install the package</h3>
+                            <p class="text-slate-400">Add FlowKit to your project with npm or yarn. One command, done.
+                            </p>
+                            <div class="mt-4 p-3 rounded-lg bg-slate-800 font-mono text-sm text-violet-400">
+                                npm install flowkit
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div
+                            class="absolute top-12 left-1/2 w-full h-0.5 bg-gradient-to-r from-pink-500 to-transparent hidden md:block">
+                        </div>
+                        <div
+                            class="relative bg-slate-800/50 rounded-3xl p-8 border border-slate-700/50 hover:border-pink-500/50 transition">
+                            <div
+                                class="w-12 h-12 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center mb-6 text-xl font-bold">
+                                2
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Pick your components</h3>
+                            <p class="text-slate-400">Browse the library and import only what you need. Everything is
+                                modular.</p>
+                            <div class="mt-4 p-3 rounded-lg bg-slate-800 font-mono text-sm text-pink-400">
+                                import { Button } from 'flowkit'
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div
+                            class="relative bg-slate-800/50 rounded-3xl p-8 border border-slate-700/50 hover:border-orange-500/50 transition">
+                            <div
+                                class="w-12 h-12 rounded-2xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center mb-6 text-xl font-bold">
+                                3
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Ship your product</h3>
+                            <p class="text-slate-400">Customize to match your brand and launch. It's that simple.</p>
+                            <div class="mt-4 p-3 rounded-lg bg-slate-800 font-mono text-sm text-orange-400">
+                                npm run build && deploy 🚀
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-sm font-semibold text-violet-600 uppercase tracking-wider">Pricing</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mt-4">Simple, transparent pricing</h2>
+                    <p class="text-lg text-slate-600 mt-4">Choose the plan that fits your needs. No hidden fees.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                    <!-- Starter -->
+                    <div class="glass-card rounded-3xl p-8 hover-lift">
+                        <div class="text-sm font-semibold text-slate-600 mb-2">Starter</div>
+                        <div class="flex items-baseline gap-1 mb-4">
+                            <span class="text-5xl font-extrabold text-slate-900">$49</span>
+                            <span class="text-slate-500">/once</span>
+                        </div>
+                        <p class="text-slate-600 mb-6">Perfect for side projects and personal use.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3 text-slate-600">
+                                <i class="ti-check text-emerald-500"></i>
+                                100+ Components
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600">
+                                <i class="ti-check text-emerald-500"></i>
+                                5 Page Templates
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600">
+                                <i class="ti-check text-emerald-500"></i>
+                                1 Year Updates
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-400">
+                                <i class="ti-close"></i>
+                                Figma Files
+                            </li>
+                        </ul>
+                        <button
+                            class="w-full py-3 rounded-xl border-2 border-slate-200 text-slate-700 font-semibold hover:border-violet-300 hover:bg-violet-50 transition">
+                            Get Starter
+                        </button>
+                    </div>
+                    <!-- Pro -->
+                    <div
+                        class="relative price-popular rounded-3xl p-8 text-white hover-lift shadow-2xl shadow-violet-500/25">
+                        <div
+                            class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 text-sm font-semibold text-slate-900">
+                            Most Popular
+                        </div>
+                        <div class="text-sm font-semibold text-violet-200 mb-2">Pro</div>
+                        <div class="flex items-baseline gap-1 mb-4">
+                            <span class="text-5xl font-extrabold">$99</span>
+                            <span class="text-violet-200">/once</span>
+                        </div>
+                        <p class="text-violet-200 mb-6">Best for professionals and small teams.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3">
+                                <i class="ti-check text-emerald-400"></i>
+                                500+ Components
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="ti-check text-emerald-400"></i>
+                                20+ Page Templates
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="ti-check text-emerald-400"></i>
+                                Lifetime Updates
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="ti-check text-emerald-400"></i>
+                                Figma Files Included
+                            </li>
+                        </ul>
+                        <button
+                            class="w-full py-3 rounded-xl bg-white text-violet-700 font-semibold hover:bg-violet-50 transition">
+                            Get Pro
+                        </button>
+                    </div>
+                    <!-- Team -->
+                    <div class="glass-card rounded-3xl p-8 hover-lift">
+                        <div class="text-sm font-semibold text-slate-600 mb-2">Team</div>
+                        <div class="flex items-baseline gap-1 mb-4">
+                            <span class="text-5xl font-extrabold text-slate-900">$249</span>
+                            <span class="text-slate-500">/once</span>
+                        </div>
+                        <p class="text-slate-600 mb-6">For growing teams and agencies.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3 text-slate-600">
+                                <i class="ti-check text-emerald-500"></i>
+                                Everything in Pro
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600">
+                                <i class="ti-check text-emerald-500"></i>
+                                Unlimited Team Seats
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600">
+                                <i class="ti-check text-emerald-500"></i>
+                                Priority Support
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600">
+                                <i class="ti-check text-emerald-500"></i>
+                                Custom Components
+                            </li>
+                        </ul>
+                        <button
+                            class="w-full py-3 rounded-xl border-2 border-slate-200 text-slate-700 font-semibold hover:border-violet-300 hover:bg-violet-50 transition">
+                            Get Team
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-24 bg-white/50">
+            <div class="max-w-3xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <span class="text-sm font-semibold text-violet-600 uppercase tracking-wider">FAQ</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mt-4">Questions? Answers.</h2>
+                </div>
+                <div class="space-y-4">
+                    <div class="faq-item rounded-2xl p-6 bg-white">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-violet-100 flex items-center justify-center flex-shrink-0">
+                                <i class="ti-help-alt text-violet-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-slate-900 mb-2">What frameworks are supported?
+                                </h3>
+                                <p class="text-slate-600">FlowKit works with React, Vue, and vanilla HTML/CSS. Tailwind
+                                    CSS is included by default.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item rounded-2xl p-6 bg-white">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-violet-100 flex items-center justify-center flex-shrink-0">
+                                <i class="ti-reload text-violet-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-slate-900 mb-2">How do updates work?</h3>
+                                <p class="text-slate-600">Pro and Team plans include lifetime updates. Starter gets 1
+                                    year of updates included.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item rounded-2xl p-6 bg-white">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-violet-100 flex items-center justify-center flex-shrink-0">
+                                <i class="ti-receipt text-violet-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-slate-900 mb-2">Can I use it for client projects?
+                                </h3>
+                                <p class="text-slate-600">Absolutely! All licenses allow commercial use. Build as many
+                                    projects as you want.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item rounded-2xl p-6 bg-white">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-violet-100 flex items-center justify-center flex-shrink-0">
+                                <i class="ti-money text-violet-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-slate-900 mb-2">What's your refund policy?</h3>
+                                <p class="text-slate-600">We offer a 14-day money-back guarantee. If you're not happy,
+                                    we'll refund you, no questions asked.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="cta" class="py-24">
+            <div class="max-w-4xl mx-auto px-6">
+                <div
+                    class="relative overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-violet-600 via-purple-600 to-pink-600 p-12 md:p-16 text-center text-white">
+                    <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\" 30\" height=\"30\"
+                        viewBox=\"0 0 30 30\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Ccircle cx=\"2\"
+                        cy=\"2\" r=\"2\" fill=\"white\" fill-opacity=\"0.1\"/%3E%3C/svg%3E')]"></div>
+                    <div class="relative">
+                        <h2 class="text-4xl md:text-5xl font-extrabold mb-6">Ready to ship faster?</h2>
+                        <p class="text-xl text-violet-100 mb-8 max-w-xl mx-auto">Join thousands of designers and
+                            developers building better products with FlowKit.</p>
+                        <div class="flex flex-wrap justify-center gap-4">
+                            <a href="#pricing"
+                                class="px-8 py-4 rounded-full bg-white text-violet-700 font-semibold text-lg hover:bg-violet-50 transition inline-flex items-center gap-2">
+                                Get FlowKit Now <i class="ti-arrow-right"></i>
+                            </a>
+                            <a href="#features"
+                                class="px-8 py-4 rounded-full border-2 border-white/30 text-white font-semibold text-lg hover:bg-white/10 transition">
+                                Learn More
+                            </a>
+                        </div>
+                        <p class="mt-8 text-sm text-violet-200">
+                            <i class="ti-shield-check mr-1"></i> 14-day money-back guarantee • Instant access • Lifetime
+                            updates
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-200" role="contentinfo">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <a href="/" class="flex items-center gap-2" aria-label="FlowKit - Home">
+                <div
+                    class="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-500 to-pink-500 flex items-center justify-center">
+                    <i class="ti-infinite text-white" aria-hidden="true"></i>
+                </div>
+                <span class="font-bold text-slate-900">FlowKit</span>
+            </a>
+            <nav class="flex items-center gap-6 text-sm text-slate-600" aria-label="Footer navigation">
+                <a href="#" class="hover:text-violet-600 transition">Privacy</a>
+                <a href="#" class="hover:text-violet-600 transition">Terms</a>
+                <a href="#" class="hover:text-violet-600 transition">Support</a>
+            </nav>
+            <div class="flex items-center gap-4 text-slate-400" role="list" aria-label="Social media links">
+                <a href="#" class="hover:text-violet-600 transition" aria-label="Follow us on Twitter"
+                    role="listitem"><i class="ti-twitter-alt text-xl" aria-hidden="true"></i></a>
+                <a href="#" class="hover:text-violet-600 transition" aria-label="View our GitHub" role="listitem"><i
+                        class="ti-github text-xl" aria-hidden="true"></i></a>
+                <a href="#" class="hover:text-violet-600 transition" aria-label="Follow us on Dribbble"
+                    role="listitem"><i class="ti-dribbble text-xl" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-8 pt-8 border-t border-slate-100 text-center text-sm text-slate-500">
+            <p>&copy; 2026 FlowKit. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP Animations -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
